@@ -1,4 +1,11 @@
-#メモ
+#活動履歴
+
+##2016/12/11 PM Code for Kohoku発　保育園アプリを作ってみよう第2回
+https://www.facebook.com/events/1264705636921980/
+
+##2016/12/11 AM 90分でGitHub超入門「非エンジニアがゼロから学ぶGitHub勉強会」
+https://www.facebook.com/events/1741304736191792/
+
 ##2016/11/12 GITHUBデータ打ち込み編４時間一本勝負で保育園アプリつくってみよう！
 https://www.facebook.com/events/1224320784306837/
 
