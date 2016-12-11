@@ -1,3 +1,24 @@
+#メンバー用リンク集
+- 港北区子育てマップ
+
+https://codeforkohoku.github.io/papamama/
+
+- CodeforKohoku子育てマップ リポジトリ
+
+https://github.com/CodeforKohoku/papamama
+
+- 《Facebookグループ》港北区　オープンデータを活用した子育て情報サービス検討プロジェクト
+
+https://www.facebook.com/groups/kohoku.okp.since.2016/
+
+#wiki
+- [[これまでの活動]]
+
+各勉強会の参考資料など
+
+- [[Git環境構築メモ]]
+
+新しくGithubを使い始めたい方はこちらから。
 
 ##タスク
 - Githubリポジトリ整備（開発チーム）
@@ -6,3 +27,5 @@
 - マスタ整備（開発チーム）：小学校、小学校区、中学校、中学校区
 - CSVアドレスマッチング（開発チーム）
 - GeoJson化
+
+→第1回の覚書。GitHub Projectに移行します
