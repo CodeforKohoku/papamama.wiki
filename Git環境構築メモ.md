@@ -1,4 +1,5 @@
-# Github入門資料「非エンジニアのための Github超入門」
+# Github入門資料
+「非エンジニアのための Github超入門」
 https://docs.google.com/presentation/d/14ZhRUJWm5kJp39eyyLMCFuWPFPE3lHTwjx0AoY8nByc/edit?usp=sharing
 Githubのアカウント登録、SSHキーの設定、パソコンへのGitクライアントインストール、プロジェクトのクローンまでの手順を記載しています。
 Windows向け。
