@@ -11,6 +11,12 @@ https://github.com/CodeforKohoku/papamama
 
 https://www.facebook.com/groups/kohoku.okp.since.2016/
 
+- 保育園リスト
+
+https://docs.google.com/spreadsheets/d/1HCCg2KcCZJubghX-846Y4K9P3EbKIA1mO2Pgv006kIg/edit?usp=sharing
+
+※限られたメンバーのみアクセス可能です。編集したい方はアクセス権のリクエストをお願いします。
+
 #wiki
 - [[これまでの活動]]
 
