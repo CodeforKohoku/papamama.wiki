@@ -1,4 +1,4 @@
-#メンバー用リンク集
+# メンバー用リンク集
 - 港北区子育てマップ
 
 https://codeforkohoku.github.io/papamama/
@@ -11,13 +11,24 @@ https://github.com/CodeforKohoku/papamama
 
 https://www.facebook.com/groups/kohoku.okp.since.2016/
 
-- 保育園リスト
+- 保育園リスト（データ入力シート）
 
 https://docs.google.com/spreadsheets/d/1HCCg2KcCZJubghX-846Y4K9P3EbKIA1mO2Pgv006kIg/edit?usp=sharing
 
 ※限られたメンバーのみアクセス可能です。編集したい方はアクセス権のリクエストをお願いします。
 
-#wiki
+- データソース
+-- 幼稚園保育園ガイド（最新版）
+-- 横浜市認可保育所データ
+https://www.city.yokohama.lg.jp/kurashi/kosodate-kyoiku/hoiku-yoji/shisetsu/info/hoiku-ichiran/ninka-opendata.html
+-- 港北区保育所データ
+https://www.city.yokohama.lg.jp/kohoku/kusei/tokei/opendata/kodomo.html
+-- 港北区 学童データ
+https://www.city.yokohama.lg.jp/kohoku/kurashi/kosodate_kyoiku/hokago/gakudou.html
+-- 横浜市 障害児通所支援事業データ
+https://www.city.yokohama.lg.jp/kurashi/kosodate-kyoiku/oyakokenko/shogaihoken/shien/tuushosien.html
+
+# wiki
 - [[これまでの活動]]
 
 各勉強会の参考資料など
