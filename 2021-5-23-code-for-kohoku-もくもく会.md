@@ -1,10 +1,4 @@
 # 今日のおしながき
-## 集まる人・コト
-* Now+（なうぷらす）
-* 
-* 
-* 
-
 ## やりたいことリスト
 A班）新設園の追加（港北区）
 https://github.com/CodeforKohoku/papamama/issues/96
