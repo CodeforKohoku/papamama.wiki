@@ -1,4 +1,16 @@
 # 今日のおしながき
+## リンク
+港北区子育てマップ
+https://codeforkohoku.github.io/papamama/
+
+《Facebookグループ》港北区　オープンデータを活用した子育て情報サービス検討プロジェクト
+https://www.facebook.com/groups/kohoku.okp.since.2016/
+
+保育園リスト（データ入力シート） 
+https://docs.google.com/spreadsheets/d/1HCCg2KcCZJubghX-846Y4K9P3EbKIA1mO2Pgv006kIg/edit?usp=sharing
+
+
+
 ## やりたいことリスト
 A班）新設園の追加（港北区）
 https://github.com/CodeforKohoku/papamama/issues/96
